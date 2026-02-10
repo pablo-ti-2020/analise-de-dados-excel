@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Análise de Dados Aplicada à Gestão - Prático</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f2f4f8}
+header{background:linear-gradient(135deg,#003366,#0f62fe);color:white;padding:20px;text-align:center}
+section{padding:16px}
+.card{background:white;border-radius:12px;padding:14px;margin-bottom:16px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.card h2{margin-top:0}
+ul{padding-left:20px}
+label{display:block;background:#eef1f6;padding:8px;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.correct{background:#d4edda!important}
+.wrong{background:#f8d7da!important}
+.explanation{display:none;font-size:13px;margin-top:6px}
+button{width:100%;padding:14px;background:#003366;color:white;border:none;border-radius:12px;font-size:18px;cursor:pointer}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📊 Análise de Dados Aplicada à Gestão</h1>
+<p>Prof. Pablo Henrique Lima dos Santos – <a href="mailto:pablo.santos@edu.sc.senai.br" style="color:white;text-decoration:underline">pablo.santos@edu.sc.senai.br</a></p>
+<p>Curso de Aprendizagem Industrial – Assistente Administrativo</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>📘 Módulo 1 – Introdução ao Excel</h2>
+<ul>
+<li>Conceitos básicos do Excel: células, linhas, colunas e planilhas</li>
+<li>Salvamento e organização de arquivos</li>
+<li>Exemplo prático: Criar uma planilha de notas de alunos com 3 colunas (Nome, Nota1, Nota2)</li>
+<li>Exercício: Adicione uma coluna "Média" e calcule a média de cada aluno manualmente</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>➗ Módulo 2 – Funções Condicionais e Matemática</h2>
+<ul>
+<li>Função SE: <code>=SE(condição;valor_se_verdadeiro;valor_se_falso)</code></li>
+<li>Função MÉDIA: <code>=MÉDIA(A2:C2)</code></li>
+<li>Formatação Condicional: destaque valores maiores que 7 em verde</li>
+<li>Exemplo prático: Adicione SE para mostrar "Aprovado" se a média >= 7, "Reprovado" se < 7</li>
+<li>Exercício: Use SE(E()) para mostrar "Aprovado com mérito" se Nota1>=8 e Nota2>=8</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📦 Módulo 3 – Controle de Estoque</h2>
+<ul>
+<li>Crie uma planilha: Produto, Quantidade em Estoque, Estoque Mínimo</li>
+<li>Use Validação de Dados para impedir números negativos</li>
+<li>Exemplo prático: Se Quantidade < Estoque Mínimo, mostrar alerta usando Formatação Condicional</li>
+<li>Exercício: Adicione uma coluna "Status" usando SE para mostrar "Repor" ou "OK"</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📊 Módulo 4 – Funções Estatísticas</h2>
+<ul>
+<li>Funções: MÁXIMO, MÍNIMO, MAIOR, MENOR, MÉDIA</li>
+<li>Contagem: CONT.SE, CONT.SES, CONT.NÚM, CONT.VALORES, CONTAR.VAZIO</li>
+<li>Exemplo prático: Em uma lista de notas, conte quantos alunos tiraram acima de 7 usando CONT.SE</li>
+<li>Exercício: Use MÉDIA.SE para calcular média apenas dos alunos aprovados</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📅 Módulo 5 – Datas e Importação de Dados</h2>
+<ul>
+<li>Diferença entre datas: =HOJE()-A2</li>
+<li>Análise Descritiva, Preditiva e Prescritiva</li>
+<li>Exemplo prático: Calcule prazo de entrega de pedidos usando datas</li>
+<li>Exercício: Importe cotação do dólar da web e calcule o valor em reais de um produto em dólares</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📈 Módulo 6 – Tabelas Dinâmicas</h2>
+<ul>
+<li>Crie uma tabela dinâmica com colunas: Produto, Vendas, Região</li>
+<li>Campos calculados: Calcular lucro = Vendas - Custo</li>
+<li>Exercício: Faça gráfico dinâmico mostrando total de vendas por região</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>📊 Módulo 7 – Dashboards e Macros</h2>
+<ul>
+<li>Crie dashboard resumindo vendas e estoque em gráficos e tabelas</li>
+<li>Grave macro simples para atualizar dados automaticamente</li>
+<li>Exercício: Grave macro para formatar planilha com cores e negrito em cabeçalhos</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🎯 Quiz Prático</h2>
+
+<script>
+const perguntas = [
+["Você quer mostrar 'Aprovado' para alunos com média >=7, e 'Reprovado' caso contrário. Qual fórmula usar?",0,"Correto! Use =SE(Média>=7;\"Aprovado\";\"Reprovado\")"],
+["Você precisa contar quantos produtos estão abaixo do estoque mínimo. Qual função usar?",1,"Correto! Use =CONT.SE(Quantidade;\"<\"&EstoqueMínimo) para contar quantos estão abaixo do mínimo"],
+["Você quer calcular média de vendas apenas dos produtos que atingiram meta >=100. Qual função usar?",2,"Correto! Use =MÉDIA.SE(Vendas;\">=100\") para calcular a média apenas dos que atingiram a meta"],
+["Você quer destacar células com valor negativo em vermelho. Qual recurso usar?",3,"Correto! Use Formatação Condicional para definir regra 'menor que 0' e cor vermelha"]
+];
+
+document.write(perguntas.map((p,i)=>`
+<div class="question">
+<p><strong>Exercício ${i+1}:</strong> ${p[0]}</p>
+<label><input type="radio" name="q${i}" value="0"> SE Simples</label>
+<label><input type="radio" name="q${i}" value="1"> CONT.SE</label>
+<label><input type="radio" name="q${i}" value="2"> MÉDIA.SE</label>
+<label><input type="radio" name="q${i}" value="3"> Formatação Condicional</label>
+<div class="explanation">${p[2]}</div>
+</div>
+`).join(""));
+</script>
+
+<button onclick="corrigir()">Enviar respostas</button>
+</div>
+
+</section>
+
+<script>
+function corrigir(){
+document.querySelectorAll('.question').forEach((q,idx)=>{
+const correta=perguntas[idx][1];
+q.querySelectorAll('label').forEach(l=>{
+const i=l.querySelector('input');
+if(i.checked){
+if(Number(i.value)===correta){l.classList.add('correct')}
+else{l.classList.add('wrong')}
+q.querySelector('.explanation').style.display="block";
+}
+});
+});
+}
+</script>
+
+</body>
+</html>
